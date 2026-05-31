@@ -1,5 +1,3 @@
-# adr-hazard-placard
-ADR Hazard Placard Generator for Fire Department
 <!DOCTYPE html>
 <html lang="en">
 <head>
